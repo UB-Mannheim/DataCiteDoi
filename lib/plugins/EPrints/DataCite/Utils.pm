@@ -32,7 +32,7 @@ sub generate_doi
 
     # construct the DOI string
     my $prefix = $repository->get_conf( "datacitedoi", "prefix" );
-    my $thisdoi = $prefix.$delim1.$repository->get_conf( "datacitedoi", "repoid" ).$delim2.$id;
+    my $thisdoi = $prefix.$delim1.$id;
     
     return $thisdoi;    
 }
