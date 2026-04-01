@@ -211,4 +211,10 @@
     <epp:phrase id="datasetname_datacite">DataCite</epp:phrase>
     <epp:phrase id="datasethelp_datacite">Stores DataCite details for records, used to construct tombstone pages</epp:phrase>
 
+    <!-- Fieldnames -->
+    <epp:phrase id="datacite_fieldname_citation">Citation</epp:phrase>
+    <epp:phrase id="datacite_fieldname_dataciteid">DataCite ID</epp:phrase>
+    <epp:phrase id="datacite_fieldname_datasetid">Dataset ID</epp:phrase>
+    <epp:phrase id="datacite_fieldname_doi">DOI</epp:phrase>
+    <epp:phrase id="datacite_fieldname_objectid">Object ID</epp:phrase>
 </epp:phrases>
